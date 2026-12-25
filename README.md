@@ -8,7 +8,7 @@ I build and share Home Assistant custom integrations, automation scripts, and ho
 
 Feel free to dig through my repositories or browse my collection of quick snippets on Gists.
 
-[![gist](https://img.shields.io/badge/Github-Gist-blue?logo=github)](https://gist.github.com/zubir2k)&nbsp;![Follow](https://img.shields.io/github/followers/zubir2k)
+[![gist](https://raw.githubusercontent.com/zubir2k/zubir2k/badges/gist.svg)](https://gist.github.com/zubir2k)&nbsp;[![Follow](https://raw.githubusercontent.com/zubir2k/zubir2k/badges/followers.svg)](https://github.com/zubir2k?tab=followers)
 
 If you'd like to show some support, a ⭐ on my projects!
 

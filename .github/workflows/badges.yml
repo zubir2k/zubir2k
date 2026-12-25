@@ -1,0 +1,17 @@
+name: Update Static Badges
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  push:
+    branches: ["main"]
+    paths:
+      - ".github/workflows/badges.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  badges:
+    uses: zubir2k/.github/.github/workflows/static-badges.yml@main
